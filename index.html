@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Gabung VCF ke TXT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Gabung VCF ke TXT</h1>
+  <div class="container">
+
+    <label>Upload File VCF (bisa banyak):</label>
+    <input type="file" id="vcfFiles" accept=".vcf" multiple>
+
+    <!-- LIST FILE -->
+    <div id="fileList"></div>
+
+    <!-- DETECT OPTION -->
+    <label style="margin-top:15px;">Mode Detect:</label>
+    <label><input type="checkbox" id="detect1" checked> Detect 1 (Bebas ≥10 digit)</label>
+    <label><input type="checkbox" id="detect2"> Detect 2 (TEL VCF)</label>
+
+    <div id="detectInfo" style="margin-top:10px; font-weight:bold;"></div>
+
+    <label for="output">Preview / Edit Nomor:</label>
+    <textarea id="output"></textarea>
+
+    <label for="fileName">Nama File (opsional):</label>
+    <input type="text" id="fileName">
+
+    <label>
+      <input type="checkbox" id="cleanSymbols">
+      Hapus simbol (+ dan -)
+    </label>
+
+    <div id="countDisplay"></div>
+
+    <button id="downloadBtn">Download TXT</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
